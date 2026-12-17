@@ -1,0 +1,23 @@
+{
+  "title": "Pane Facts open data",
+  "upload_type": "dataset",
+  "description": "<p>Open CC BY 4.0 tables behind Pane Facts's guides. Every figure names the page it was read on. The canonical, latest copy of each table lives on its page:</p><ul><li><a href=\"https://panefacts.com/windows/homes-built-before-1980-by-state/\">Homes built before 1980 by U.S. state, 2025</a></li></ul>",
+  "creators": [
+    {
+      "name": "Pane Facts"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "open data",
+    "United States"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://panefacts.com/windows/homes-built-before-1980-by-state/",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    }
+  ]
+}
